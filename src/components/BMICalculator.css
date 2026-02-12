@@ -5,11 +5,12 @@
 }
 
 .bmi-card {
-  background: white;
+  background: rgba(30, 41, 59, 0.95);
   border-radius: 15px;
   padding: 40px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
   animation: slideIn 0.5s ease-out;
+  border: 1px solid rgba(37, 99, 235, 0.3);
 }
 
 @keyframes slideIn {
@@ -90,7 +91,7 @@
 .input-group label {
   display: block;
   margin-bottom: 8px;
-  color: #333;
+  color: #cbd5e1;
   font-weight: 500;
   font-size: 14px;
 }
